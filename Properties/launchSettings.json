@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Consolelevel22": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
